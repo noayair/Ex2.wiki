@@ -43,5 +43,5 @@ node.
 
 *  **edgeSize()**- the number of edges (assume directional graph).
 
-* **toString()**- function that prints the Node as a string. for example- "3" (for the node that has key is 3). 
+* **toString()**- function that prints the Node as a string. for example- "key: 3" (for the node that has key is 3). 
 
