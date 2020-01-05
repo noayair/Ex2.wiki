@@ -12,21 +12,21 @@ A graph on which to make the functions in class.
 
 3.function:
 
-* init - Init a graph from file.
+* **init** - Init a graph from file.
 
-* save- Saves the graph to a file.
+* **save**- Saves the graph to a file.
 
-* isConnected- Returns true if and only if (iff) there is a valid path from every node to each.
+* **isConnected**- Returns true if and only if (iff) there is a valid path from every node to each.
 
-* shortestPathDist - returns the length of the shortest path between src to dest.
+* **shortestPathDist** - returns the length of the shortest path between src to dest. https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
 
-* shortestPath- returns the the shortest path between src to dest - as an ordered List of nodes: src--> n1-->n2-->...dest
+* **shortestPath**- returns the the shortest path between src to dest - as an ordered List of nodes: src--> n1-->n2-->...dest
 
-* TSP- computes a relatively short path which visit each node in the targets List.
+* **TSP**- computes a relatively short path which visit each node in the targets List.
 
-* copy()- compute a deep copy of this graph.
+* **copy()**- compute a deep copy of this graph.
 
-* toString()- function that prints the Graph_algo as a string.
+* **toString()**- function that prints the Graph_algo as a string.
 
 
 
