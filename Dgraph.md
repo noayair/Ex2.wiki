@@ -1,5 +1,8 @@
 The Dgraph class represents a directional weighted graph. in this class you can build a graph, add new nodes, connect 2 nodes, remove nodes or edges from the graph and to get the number of the nodes and edges that in the graph and a list of them.
 
+**HashMap**
+HashMap is part of Java's collection. It provides the basic implementation of the Map interface of Java. It stores the data in (Key, Value) pairs. To access a value one must know its key. HashMap is known as HashMap because it uses a technique called Hashing. Hashing is a technique of converting a large String to small String that represents the same String. A shorter value helps in indexing and faster searches. HashSet also uses HashMap internally. It internally uses a link list to store key-value pairs already explained in HashSet in detail and further articles. We chose to use hashmap because acts on the graph in O(1).
+
 The class have:
 
 1. features:
