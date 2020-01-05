@@ -19,3 +19,5 @@ A graph on which to make the functions in class.
 * **TSP-** computes a relatively short path which visit each node in the targets List.
 * **copy()-** compute a deep copy of this graph.
 * **toString()-** function that prints the Graph_algo as a string.
+
+additionally We also have "Unit test" for Graph_algo, called 'Graph_algoTest'.
