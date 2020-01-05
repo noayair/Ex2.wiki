@@ -30,7 +30,8 @@ If the user deletes a point that does not exist, then we will see an error.
 * **TSP**- computes a relatively short path which visit each node in the targets List. as you can visit a node more than once, and there is no need to return to source node, just a simple path going over all nodes in the list.
 The user should enter the list like that- **number,number**.
 
-* **DrawGraph**- The nodes are marked in blue and write their key. 
+* **DrawGraph**- The function opens a screen and draws the graph there.
+  The nodes are marked in blue and write their key. 
 
   The edge painted red and are written in the middle of their weight.
 
