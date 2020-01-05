@@ -16,7 +16,7 @@ A graph on which to make the functions in class.
 
 * **save**- Saves the graph to a file.
 
-* **isConnected**- Returns true if and only if (iff) there is a valid path from every node to each.
+* **isConnected**- Returns true if and only if there is a valid path from every node to each.
 
 * **shortestPathDist** - returns the length of the shortest path between src to dest. https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
 
