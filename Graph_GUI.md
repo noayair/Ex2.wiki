@@ -1,4 +1,4 @@
-The package contains class named Graph_GUI. this class can show graph and algorithms actions on it and draw them on the screen.
+The package contains class named Graph_GUI. this class can show graph and algorithms actions on it and draw them on the screen. All change in the graph opens a new screen with the updated graph
 
 The class have:
 
