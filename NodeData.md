@@ -25,17 +25,17 @@ We chose to use hashmap because
 2. Getters and setters.
 
 3. Functions:
-   * add_edge- add a new edge to the hash map.
+* **add_edge**- add a new edge to the hash map.
 
-   * getE()- This method return a pointer (shallow copy) for the collection representing all the edges getting out of the 
+* **getE()**- This method return a pointer (shallow copy) for the collection representing all the edges getting out of the 
 given node (all the edges starting (source) at the given node).
 
-  * remove_node- Delete the node (with the given ID) from the graph ,and removes all edges which starts or ends at this 
+* **remove_node**- Delete the node (with the given ID) from the graph ,and removes all edges which starts or ends at this 
 node.
 
-  * remove_edge-  Delete the edge from the graph.
+* **remove_edge**-  Delete the edge from the graph.
 
-  * edgeSize()- the number of edges (assume directional graph).
+*  **edgeSize()**- the number of edges (assume directional graph).
 
-  * toString()- function that prints the Node as a string.
+* **toString()**- function that prints the Node as a string.
 
