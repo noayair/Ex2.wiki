@@ -1,6 +1,9 @@
 represents the set of operations applicable on a directional edge(src,dest) in a (directional) weighted graph.
 
 The class have:
+
+features:
+
    src- the node from which I came.
    dest- a node to which I go.
    weight- the weight of the edge.
