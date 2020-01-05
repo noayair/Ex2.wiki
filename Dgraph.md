@@ -26,6 +26,6 @@ The class have:
 * **nodeSize-** this method returns the number of vertices (nodes) in the graph.
 * **edgeSize-** this method returns the number of edges (assume directional graph).
 * **getMC-** this method returns the Mode Count - for testing changes in the graph.
-* **toString-** this method prints the graph(just the keys of the nodes) as a string. For example- "2 3 4 " (with a ' ' between every key and at the end of the string).
+* **toString-** this method prints the graph(the keys and the edges) as a string. For example- "key: 1, edges: [src: 1 dest: 2, src: 1 dest: 4] key: 2,  key: 3, edges: [src: 3 dest: 1]".
 
 additionally We also have "Unit test" for Dgraph, called 'DgraphTest'.
