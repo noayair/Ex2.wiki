@@ -38,5 +38,7 @@ The user should enter the list like that- **number,number**.
 
   The yellow points indicate the direction of the edge, The point will be closer to the destination.
 
+![גרף](https://user-images.githubusercontent.com/57597109/71783613-d0819b00-2ff1-11ea-9c29-b5c54e6b9586.jpeg)
+
 
 
