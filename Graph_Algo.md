@@ -26,7 +26,7 @@ A graph on which to make the functions in class.
 
 * copy()- compute a deep copy of this graph.
 
-*toString()- function that prints the Graph_algo as a string.
+* toString()- function that prints the Graph_algo as a string.
 
 
 
