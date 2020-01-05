@@ -17,4 +17,4 @@ features:
 2.Getters and setters.
 
 3.function:
-*  **toString()** - Function that prints the EdgeData as a string.
+*  **toString()** - Function that prints the EdgeData as a string. for example- "src: 1 dest: 2".
