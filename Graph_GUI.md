@@ -31,6 +31,7 @@ If the user deletes a point that does not exist, then we will see an error.
 The user should enter the list like that- **number,number**.
 
 * **DrawGraph**- The function opens a screen and draws the graph there.
+
   The nodes are marked in blue and write their key. 
 
   The edge painted red and are written in the middle of their weight.
