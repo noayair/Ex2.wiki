@@ -15,28 +15,28 @@ The class have:
     HashMap<Integer,edge_data> - hash map of all the edges that emerge from the node
 
 1. 4 constructors:
-   Defult constractor.
+  * Defult constractor.
 
-   NodeData (int key , double weight , Point3D location , String info , int tag).
+  * NodeData (int key , double weight , Point3D location , String info , int tag).
 
-   NodeData(int key).
+  * NodeData(int key).
 
-   NodeData(int key , Point3D p).
+  * NodeData(int key , Point3D p).
 
 2. Getters and setters.
 
 3. Functions:
-   add_edge- add a new edge to the hash map.
+   * add_edge- add a new edge to the hash map.
 
-   getE()- This method return a pointer (shallow copy) for the collection representing all the edges getting out of the 
+   * getE()- This method return a pointer (shallow copy) for the collection representing all the edges getting out of the 
 given node (all the edges starting (source) at the given node).
 
-   remove_node- Delete the node (with the given ID) from the graph ,and removes all edges which starts or ends at this 
+  * remove_node- Delete the node (with the given ID) from the graph ,and removes all edges which starts or ends at this 
 node.
 
-   remove_edge-  Delete the edge from the graph.
+  * remove_edge-  Delete the edge from the graph.
 
-   edgeSize()- the number of edges (assume directional graph).
+  * edgeSize()- the number of edges (assume directional graph).
 
-   toString()- function that prints the Node as a string.
+  * toString()- function that prints the Node as a string.
 
