@@ -2,11 +2,17 @@ NodeData-
  the class this class represents the set of operations applicable on a node (vertex) in a (directional) weighted graph.
 
 The class have:
+
     key - the id of the node.
+
     weight - the weight of the node.
+
     location - the location of the node.
+
     info - indicates which node I came from, used for functions in Graph_Algo.
+
     tag - indicates if I was already at this vertex or not, used for functions in Graph_Algo.
+
     HashMap<Integer,edge_data> - hash map of all the edges that emerge from the node
 
 **HashMap**
