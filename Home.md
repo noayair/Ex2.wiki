@@ -1,8 +1,8 @@
 The project written by:
 
-Noa Yair - 313431702
+Noa Yair
 
-Oriya Kronfeld - 314078585
+Oriya Kronfeld
 
 Our project enable the user to build Graph , and run algorithms (for example, check the short path from point to point, check if the graph is connected) ,and draw them on the screen. 
 We defined it so that every node holds a hash-map of edge that coming out of it.
